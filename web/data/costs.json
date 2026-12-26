@@ -1,0 +1,11 @@
+{
+  "ringgit_per_dollar": { "value": 4.1515, "from": "Bank Negara Malaysia, 24 December 2026", "link": "https://data.bnm.gov.my/dashboards/exchange-rates?view=table_builder" },
+  "hosting_usd_per_1000": [
+    { "label": "Static site, free plan", "value": 0 },
+    { "label": "Static site, public estimate", "value": 0.056 },
+    { "label": "Static site, cautious ceiling", "value": 1 },
+    { "label": "Server that runs the model", "value": 2.15 }
+  ],
+  "donors_per_1000": { "low": 2.5, "high": 10 },
+  "gift_rm": { "low": 10, "high": 200, "start": 25 }
+}

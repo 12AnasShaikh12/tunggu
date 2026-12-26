@@ -1,0 +1,28 @@
+{
+  "id": "week-1",
+  "sponsor": "Sample sponsor",
+  "opened": "2026-12-26T00:00:00+08:00",
+  "clock": "2027-01-04T10:00:00+08:00",
+  "pool": 200000,
+  "ratio": 1,
+  "payer_cap": 5000,
+  "animal_cap": 15000,
+  "hold_days": 7,
+  "slots": 8,
+  "rescuer_cap": 2,
+  "burst": {
+    "gifts": 5,
+    "minutes": 10
+  },
+  "gifts": [
+    1000,
+    2500,
+    5000
+  ],
+  "fee": {
+    "percent": 3,
+    "fixed": 100,
+    "from": "Stripe Malaysia's listed price for FPX and local cards",
+    "link": "https://stripe.com/en-my/pricing"
+  }
+}

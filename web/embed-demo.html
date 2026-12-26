@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Tunggu card on another website</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { margin: 0; font: 17px/1.6 Georgia, serif; color: #222; background: #fff; }
+  main { width: min(720px, 100% - 32px); margin: 40px auto; }
+  pre { background: #f1f1f1; padding: 14px; overflow-x: auto; font-size: 14px; }
+  tunggu-card { margin: 22px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Stand-in for a listing page</h1>
+  <p>This plain page plays the part of someone else’s website. The two cards below come from one script tag and pick up nothing from this page’s styles.</p>
+  <tunggu-card></tunggu-card>
+  <tunggu-card animal="a11"></tunggu-card>
+  <p>The code a website adds:</p>
+  <pre>&lt;script type="module" src="https://YOUR-SITE/embed.js"&gt;&lt;/script&gt;
+&lt;tunggu-card animal="a11"&gt;&lt;/tunggu-card&gt;</pre>
+  <p><a href="./#give">Back to Tunggu</a></p>
+</main>
+<script type="module" src="embed.js"></script>
+</body>
+</html>

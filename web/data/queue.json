@@ -1,0 +1,222 @@
+{
+ "model_id": "fbe2bc9f1f4f",
+ "trained_on": "adoption_prediction",
+ "round": "week-1",
+ "queue": [
+  {
+   "id": "a16",
+   "place": 1,
+   "slot": true,
+   "reasons": [
+    "age",
+    "vet_care",
+    "place"
+   ]
+  },
+  {
+   "id": "a17",
+   "place": 2,
+   "slot": true,
+   "reasons": [
+    "age",
+    "vet_care",
+    "place"
+   ]
+  },
+  {
+   "id": "a10",
+   "place": 3,
+   "slot": true,
+   "reasons": [
+    "age",
+    "vet_care"
+   ]
+  },
+  {
+   "id": "a01",
+   "place": 4,
+   "slot": true,
+   "reasons": [
+    "age",
+    "vet_care"
+   ]
+  },
+  {
+   "id": "a04",
+   "place": 5,
+   "slot": true,
+   "reasons": [
+    "age",
+    "vet_care",
+    "health"
+   ]
+  },
+  {
+   "id": "a21",
+   "place": 6,
+   "slot": true,
+   "reasons": [
+    "age",
+    "place",
+    "health"
+   ]
+  },
+  {
+   "id": "a20",
+   "place": 7,
+   "slot": true,
+   "reasons": [
+    "age",
+    "vet_care"
+   ]
+  },
+  {
+   "id": "a24",
+   "place": 8,
+   "slot": true,
+   "reasons": [
+    "age",
+    "vet_care",
+    "health"
+   ]
+  },
+  {
+   "id": "a09",
+   "place": 9,
+   "slot": false,
+   "reasons": [
+    "age",
+    "place",
+    "vet_care"
+   ]
+  },
+  {
+   "id": "a02",
+   "place": 10,
+   "slot": false,
+   "reasons": [
+    "age",
+    "vet_care"
+   ]
+  },
+  {
+   "id": "a08",
+   "place": 11,
+   "slot": false,
+   "reasons": [
+    "age",
+    "place",
+    "vet_care"
+   ]
+  },
+  {
+   "id": "a07",
+   "place": 12,
+   "slot": false,
+   "reasons": [
+    "age",
+    "place",
+    "vet_care"
+   ]
+  },
+  {
+   "id": "a05",
+   "place": 13,
+   "slot": false,
+   "reasons": [
+    "age",
+    "place"
+   ]
+  },
+  {
+   "id": "a06",
+   "place": 14,
+   "slot": false,
+   "reasons": [
+    "age",
+    "place"
+   ]
+  },
+  {
+   "id": "a18",
+   "place": 15,
+   "slot": false,
+   "reasons": [
+    "age",
+    "place",
+    "vet_care"
+   ]
+  },
+  {
+   "id": "a19",
+   "place": 16,
+   "slot": false,
+   "reasons": [
+    "age"
+   ]
+  },
+  {
+   "id": "a13",
+   "place": 17,
+   "slot": false,
+   "reasons": [
+    "age"
+   ]
+  },
+  {
+   "id": "a15",
+   "place": 18,
+   "slot": false,
+   "reasons": [
+    "age",
+    "group",
+    "place"
+   ]
+  },
+  {
+   "id": "a11",
+   "place": 19,
+   "slot": false,
+   "reasons": [
+    "group",
+    "vet_care"
+   ]
+  },
+  {
+   "id": "a03",
+   "place": 20,
+   "slot": false,
+   "reasons": []
+  },
+  {
+   "id": "a14",
+   "place": 21,
+   "slot": false,
+   "reasons": [
+    "age",
+    "place"
+   ]
+  },
+  {
+   "id": "a12",
+   "place": 22,
+   "slot": false,
+   "reasons": [
+    "age",
+    "vet_care"
+   ]
+  },
+  {
+   "id": "a22",
+   "place": 23,
+   "slot": false,
+   "reasons": []
+  },
+  {
+   "id": "a23",
+   "place": 24,
+   "slot": false,
+   "reasons": []
+  }
+ ]
+}

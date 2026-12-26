@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tunggu</title>
+<meta name="claude:search" content="Tunggu is a sandbox website for matched giving to shelter animals. Eight illustrated dogs and cats sit on a row of clinic chairs, ordered by how long a model expects them to wait for a home. A visitor picks one, gives a sandbox gift that a sponsor doubles, checks a new listing in the browser, and follows every ringgit in a public ledger. Also described as a donation page, animal sponsorship queue or shelter fundraiser.">
+<meta name="description" content="Matched giving for the shelter animals likely to wait longest. Sandbox demo with sample animals.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#give">Tunggu</a>
+    <nav aria-label="Pages">
+      <a href="#give">Give</a><a href="#check">Check a listing</a><a href="#ledger">Ledger</a><a href="#method">Method</a>
+    </nav>
+    <p class="sandbox">Sandbox<span>: sample animals</span>, no real money</p>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <noscript><p class="wrap notice">This page needs JavaScript to draw the queue and work out gifts.</p></noscript>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p><strong>Tunggu</strong> means “wait” in Malay. It is an entry for the PetFinder.my AI Fur Good hackathon and is not run by PetFinder.my. The animals, shelters, sponsor and payments here are made up.</p>
+    <p>Code under Apache 2.0, text under CC BY 4.0.</p>
+  </div>
+</footer>
+<p id="say" class="unseen" role="status" aria-live="polite"></p>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

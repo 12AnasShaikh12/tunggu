@@ -1,0 +1,72 @@
+[
+ {
+  "id": "r1",
+  "name": "Rumah Teduh",
+  "kind": "shelter",
+  "town": "Klang",
+  "accounts": [
+   "acct-r1"
+  ],
+  "receipts": 0
+ },
+ {
+  "id": "r2",
+  "name": "Bukit Kecil Shelter",
+  "kind": "shelter",
+  "town": "Ipoh",
+  "accounts": [
+   "acct-r2"
+  ],
+  "receipts": 0
+ },
+ {
+  "id": "r3",
+  "name": "Pantai Lama Animal Home",
+  "kind": "shelter",
+  "town": "George Town",
+  "accounts": [
+   "acct-r3"
+  ],
+  "receipts": 0
+ },
+ {
+  "id": "r4",
+  "name": "Mei",
+  "kind": "individual",
+  "town": "Petaling Jaya",
+  "accounts": [
+   "acct-r4"
+  ],
+  "receipts": 4000
+ },
+ {
+  "id": "r5",
+  "name": "Faizal",
+  "kind": "individual",
+  "town": "Johor Bahru",
+  "accounts": [
+   "acct-r5"
+  ],
+  "receipts": 0
+ },
+ {
+  "id": "r6",
+  "name": "Kavitha",
+  "kind": "individual",
+  "town": "Kuala Lumpur",
+  "accounts": [
+   "acct-r6"
+  ],
+  "receipts": 0
+ },
+ {
+  "id": "r7",
+  "name": "Sungai Dua Rescue House",
+  "kind": "shelter",
+  "town": "Melaka",
+  "accounts": [
+   "acct-r7"
+  ],
+  "receipts": 0
+ }
+]

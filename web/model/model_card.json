@@ -1,0 +1,716 @@
+{
+ "model_id": "fbe2bc9f1f4f",
+ "trained_on": "adoption_prediction",
+ "rows": 14993,
+ "rescuers": 5595,
+ "base_rate": 0.2799306342960048,
+ "features": [
+  "is_cat",
+  "age_months",
+  "is_female",
+  "is_mixed_group",
+  "breed_mixed",
+  "breed_short_hair",
+  "breed_medium_hair",
+  "breed_long_hair",
+  "breed_named",
+  "has_second_breed",
+  "size",
+  "fur",
+  "color_count",
+  "black",
+  "brown",
+  "golden",
+  "yellow",
+  "cream",
+  "gray",
+  "white",
+  "vaccinated",
+  "dewormed",
+  "sterilized",
+  "health",
+  "quantity",
+  "in_selangor",
+  "in_kuala_lumpur",
+  "in_penang",
+  "in_johor",
+  "in_perak",
+  "fee_rm",
+  "photos",
+  "videos",
+  "words",
+  "characters",
+  "exclamations",
+  "digits",
+  "non_ascii_share",
+  "has_name"
+ ],
+ "traits": 30,
+ "typical_advert": {
+  "fee_rm": 0.0,
+  "photos": 3.0,
+  "videos": 0.0,
+  "words": 44.0,
+  "characters": 238.0,
+  "exclamations": 0.0,
+  "digits": 0.0,
+  "non_ascii_share": 0.0,
+  "has_name": 1.0
+ },
+ "reasons": {
+  "age": [
+   "age_months"
+  ],
+  "breed": [
+   "breed_mixed",
+   "breed_short_hair",
+   "breed_medium_hair",
+   "breed_long_hair",
+   "breed_named",
+   "has_second_breed"
+  ],
+  "sex": [
+   "is_female",
+   "is_mixed_group"
+  ],
+  "size": [
+   "size"
+  ],
+  "fur": [
+   "fur"
+  ],
+  "color": [
+   "color_count",
+   "black",
+   "brown",
+   "golden",
+   "yellow",
+   "cream",
+   "gray",
+   "white"
+  ],
+  "vet_care": [
+   "vaccinated",
+   "dewormed",
+   "sterilized"
+  ],
+  "health": [
+   "health"
+  ],
+  "group": [
+   "quantity"
+  ],
+  "place": [
+   "in_selangor",
+   "in_kuala_lumpur",
+   "in_penang",
+   "in_johor",
+   "in_perak"
+  ]
+ },
+ "typical_traits": {
+  "dog": {
+   "age": [
+    3.0
+   ],
+   "breed": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sex": [
+    1.0,
+    0.0
+   ],
+   "size": [
+    2.0
+   ],
+   "fur": [
+    1.0
+   ],
+   "color": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "vet_care": [
+    2.0,
+    2.0,
+    0.0
+   ],
+   "health": [
+    1.0
+   ],
+   "group": [
+    1.0
+   ],
+   "place": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "cat": {
+   "age": [
+    3.0
+   ],
+   "breed": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sex": [
+    1.0,
+    0.0
+   ],
+   "size": [
+    2.0
+   ],
+   "fur": [
+    1.0
+   ],
+   "color": [
+    2.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "vet_care": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "health": [
+    1.0
+   ],
+   "group": [
+    1.0
+   ],
+   "place": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "calibrators": {
+  "actual": {
+   "kind": "platt",
+   "slope": 0.9825764425187525,
+   "intercept": -0.03231829623124911
+  },
+  "frozen": {
+   "kind": "platt",
+   "slope": 1.004396052375127,
+   "intercept": 0.06235380442258962
+  }
+ },
+ "size": {
+  "model_id": "fbe2bc9f1f4f",
+  "trees": 279,
+  "leaves": 4185,
+  "onnx_bytes": 303209,
+  "json_bytes": 169545,
+  "largest_margin_gap": 2.5902133020672125e-06
+ },
+ "metrics": {
+  "source": "adoption_prediction",
+  "rows": 14993,
+  "rescuers": 5595,
+  "long_stay": 4197,
+  "base_rate": 0.2799306342960048,
+  "rounds_by_fold": [
+   273,
+   454,
+   279,
+   364,
+   265
+  ],
+  "models": {
+   "base_rate": {
+    "auc": 0.5,
+    "auc_by_fold": [
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "auc_pooled_after_calibration": 0.47318058436030674,
+    "brier": 0.20177936816134853,
+    "calibrator": "none",
+    "brier_by_calibrator": null,
+    "largest_decile_gap": 0.04561347340336841,
+    "expected_calibration_error": 0.021438529092542437
+   },
+   "age_only": {
+    "auc": 0.6428883224261396,
+    "auc_by_fold": [
+     0.6290597184103477,
+     0.6173593755385135,
+     0.6282520289524345,
+     0.6753032747036039,
+     0.6644672145257985
+    ],
+    "auc_pooled_after_calibration": 0.5946856127848691,
+    "brier": 0.19708192092327523,
+    "calibrator": "isotonic",
+    "brier_by_calibrator": {
+     "platt": 0.20010242632792427,
+     "isotonic": 0.19708192092327523
+    },
+    "largest_decile_gap": 0.10999738305528296,
+    "expected_calibration_error": 0.04010824125890328
+   },
+   "logistic": {
+    "auc": 0.6979239766547154,
+    "auc_by_fold": [
+     0.7059407706603604,
+     0.6742407548013205,
+     0.6919169577708733,
+     0.7080631909766013,
+     0.7094582090644219
+    ],
+    "auc_pooled_after_calibration": 0.6933585741080958,
+    "brier": 0.18196400204848648,
+    "calibrator": "platt",
+    "brier_by_calibrator": {
+     "platt": 0.18196400204848648,
+     "isotonic": 0.18218590731175602
+    },
+    "largest_decile_gap": 0.03786104504740351,
+    "expected_calibration_error": 0.011936743657383559,
+    "auc_interval": [
+     0.6772287491296399,
+     0.7075206118106978
+    ],
+    "brier_interval": [
+     0.17239101145149657,
+     0.19199075532561277
+    ]
+   },
+   "trees": {
+    "auc": 0.7523678785705081,
+    "auc_by_fold": [
+     0.7478092509162884,
+     0.7253445702701941,
+     0.7335240870445462,
+     0.7831642734095514,
+     0.7719972112119606
+    ],
+    "auc_pooled_after_calibration": 0.7485063940147443,
+    "brier": 0.16931234931618913,
+    "calibrator": "platt",
+    "brier_by_calibrator": {
+     "platt": 0.16931234931618913,
+     "isotonic": 0.1697410586046036
+    },
+    "largest_decile_gap": 0.01893674084459762,
+    "expected_calibration_error": 0.005868024119977417,
+    "auc_interval": [
+     0.7339967363024456,
+     0.7622521950633832
+    ],
+    "brier_interval": [
+     0.15987437552675487,
+     0.17888829892804978
+    ]
+   },
+   "trees_frozen": {
+    "auc": 0.7358694238678671,
+    "auc_by_fold": [
+     0.726931110075432,
+     0.725658931568454,
+     0.7193685232971135,
+     0.7685076631911958,
+     0.7388808912071407
+    ],
+    "auc_pooled_after_calibration": 0.7340803669552424,
+    "brier": 0.17332393437864713,
+    "calibrator": "platt",
+    "brier_by_calibrator": {
+     "platt": 0.17332393437864713,
+     "isotonic": 0.17347853368621127
+    },
+    "largest_decile_gap": 0.026054254540939903,
+    "expected_calibration_error": 0.009668315529093658,
+    "auc_interval": [
+     0.7177662047568036,
+     0.7475578418495056
+    ],
+    "brier_interval": [
+     0.16377135405275042,
+     0.1831816596699946
+    ]
+   },
+   "trees_neglected": {
+    "auc": 0.7142145410542697,
+    "auc_by_fold": [
+     0.7371529755637258,
+     0.6942267182038168,
+     0.6950673196763038,
+     0.7257935183373426,
+     0.7188321734901596
+    ],
+    "auc_pooled_after_calibration": 0.7030837032891841,
+    "brier": 0.1808145745135969,
+    "calibrator": "platt",
+    "brier_by_calibrator": {
+     "platt": 0.1808145745135969,
+     "isotonic": 0.18176294307877766
+    },
+    "largest_decile_gap": 0.044982871675554925,
+    "expected_calibration_error": 0.012137850142723818
+   },
+   "trees_traits_only": {
+    "auc": 0.7371666907438035,
+    "auc_by_fold": [
+     0.7272823779193205,
+     0.7301344025098774,
+     0.7162181613916829,
+     0.7660228741995756,
+     0.7461756376985612
+    ],
+    "auc_pooled_after_calibration": 0.73555832546104,
+    "brier": 0.17280632765181453,
+    "calibrator": "platt",
+    "brier_by_calibrator": {
+     "platt": 0.17280632765181453,
+     "isotonic": 0.1732163256594002
+    },
+    "largest_decile_gap": 0.021020000397052374,
+    "expected_calibration_error": 0.00703174473381404
+   }
+  },
+  "reliability": {
+   "trees": [
+    {
+     "n": 1500,
+     "predicted": 0.05898375720250051,
+     "observed": 0.05733333333333333
+    },
+    {
+     "n": 1500,
+     "predicted": 0.10077189557238364,
+     "observed": 0.10466666666666667
+    },
+    {
+     "n": 1500,
+     "predicted": 0.134311090381363,
+     "observed": 0.132
+    },
+    {
+     "n": 1499,
+     "predicted": 0.16851835395502052,
+     "observed": 0.16144096064042696
+    },
+    {
+     "n": 1499,
+     "predicted": 0.20854403044194536,
+     "observed": 0.21480987324883255
+    },
+    {
+     "n": 1499,
+     "predicted": 0.2581239049270769,
+     "observed": 0.2608405603735824
+    },
+    {
+     "n": 1499,
+     "predicted": 0.3196157100038859,
+     "observed": 0.32354903268845897
+    },
+    {
+     "n": 1499,
+     "predicted": 0.396800388620272,
+     "observed": 0.4069379586390927
+    },
+    {
+     "n": 1499,
+     "predicted": 0.5005719563277178,
+     "observed": 0.5023348899266178
+    },
+    {
+     "n": 1499,
+     "predicted": 0.6546939122922294,
+     "observed": 0.6357571714476318
+    }
+   ],
+   "trees_frozen": [
+    {
+     "n": 1500,
+     "predicted": 0.07359825298682025,
+     "observed": 0.06333333333333334
+    },
+    {
+     "n": 1500,
+     "predicted": 0.11370260494685787,
+     "observed": 0.11266666666666666
+    },
+    {
+     "n": 1500,
+     "predicted": 0.14345416289668558,
+     "observed": 0.14733333333333334
+    },
+    {
+     "n": 1499,
+     "predicted": 0.1755374918545252,
+     "observed": 0.180787191460974
+    },
+    {
+     "n": 1499,
+     "predicted": 0.21299502016603886,
+     "observed": 0.21681120747164775
+    },
+    {
+     "n": 1499,
+     "predicted": 0.2584764977695569,
+     "observed": 0.24683122081387593
+    },
+    {
+     "n": 1499,
+     "predicted": 0.3125422080396812,
+     "observed": 0.3268845897264843
+    },
+    {
+     "n": 1499,
+     "predicted": 0.3915977818036276,
+     "observed": 0.41027351567711806
+    },
+    {
+     "n": 1499,
+     "predicted": 0.48726384606222606,
+     "observed": 0.48899266177451634
+    },
+    {
+     "n": 1499,
+     "predicted": 0.6317914126463435,
+     "observed": 0.6057371581054036
+    }
+   ]
+  },
+  "week": {
+   "board": 200,
+   "slots": 20,
+   "rescuer_cap": 2,
+   "hits": {
+    "oldest first": {
+     "hits": 7.5440000000000005,
+     "low": 6.3999999999999995,
+     "high": 8.802500000000002
+    },
+    "logistic regression": {
+     "hits": 11.38675,
+     "low": 10.24625,
+     "high": 12.702500000000002
+    },
+    "trees without adverts": {
+     "hits": 12.39,
+     "low": 11.24875,
+     "high": 13.749999999999998
+    },
+    "trees, advert frozen": {
+     "hits": 12.06875,
+     "low": 10.94625,
+     "high": 13.249999999999998
+    },
+    "trees, advert included": {
+     "hits": 12.6985,
+     "low": 11.450000000000003,
+     "high": 13.75
+    },
+    "random": {
+     "hits": 5.634499999999999,
+     "low": 4.59875,
+     "high": 6.499999999999999
+    }
+   }
+  },
+  "neglect": {
+   "plain score": {
+    "places_gained": 8.96175,
+    "gains_a_slot": 0.023
+   },
+   "frozen score": {
+    "places_gained": 0.0,
+    "gains_a_slot": 0.0
+   }
+  },
+  "groups": [
+   {
+    "group": "dogs",
+    "n": 8132,
+    "observed": 0.29685194294146583,
+    "predicted": 0.29942537181068374,
+    "auc": 0.74490174489316
+   },
+   {
+    "group": "cats",
+    "n": 6861,
+    "observed": 0.25987465384054803,
+    "predicted": 0.25711144015970294,
+    "auc": 0.7174099747804138
+   },
+   {
+    "group": "under 6 months",
+    "n": 9656,
+    "observed": 0.20847141673570838,
+    "predicted": 0.21514672964706671,
+    "auc": 0.7006961293525877
+   },
+   {
+    "group": "6 to 23 months",
+    "n": 3145,
+    "observed": 0.4206677265500795,
+    "predicted": 0.411252043505108,
+    "auc": 0.6579645518409827
+   },
+   {
+    "group": "2 years and over",
+    "n": 2192,
+    "observed": 0.3927919708029197,
+    "predicted": 0.3777938942539057,
+    "auc": 0.7409547718961144
+   },
+   {
+    "group": "minor or serious injury",
+    "n": 515,
+    "observed": 0.3592233009708738,
+    "predicted": 0.3506745197902094,
+    "auc": 0.7265847665847668
+   },
+   {
+    "group": "more than one animal",
+    "n": 3428,
+    "observed": 0.3258459743290548,
+    "predicted": 0.33561204319723364,
+    "auc": 0.7108147674099234
+   },
+   {
+    "group": "asks a fee",
+    "n": 2330,
+    "observed": 0.3094420600858369,
+    "predicted": 0.25492320110282846,
+    "auc": 0.7489028858992716
+   },
+   {
+    "group": "no photo",
+    "n": 341,
+    "observed": 0.624633431085044,
+    "predicted": 0.2962820803518101,
+    "auc": 0.6829151995305164
+   },
+   {
+    "group": "rescuer with one listing",
+    "n": 3783,
+    "observed": 0.436690457309014,
+    "predicted": 0.31648870023653464,
+    "auc": 0.6913814349002333
+   },
+   {
+    "group": "rescuer with over 10",
+    "n": 5732,
+    "observed": 0.17707606420097696,
+    "predicted": 0.2519398265614833,
+    "auc": 0.7695262184468503
+   },
+   {
+    "group": "outside the five named states",
+    "n": 664,
+    "observed": 0.42168674698795183,
+    "predicted": 0.32702575798253203,
+    "auc": 0.7502557663690477
+   }
+  ],
+  "mistakes": [
+   {
+    "trait": "cat",
+    "everyone": 0.457613552991396,
+    "missed_long_stays": 0.4779706275033378,
+    "false_alarms": 0.22830440587449932
+   },
+   {
+    "trait": "under 6 months",
+    "everyone": 0.6440338824784899,
+    "missed_long_stays": 0.8237650200267023,
+    "false_alarms": 0.17489986648865152
+   },
+   {
+    "trait": "2 years and over",
+    "everyone": 0.1462015607283399,
+    "missed_long_stays": 0.1081441922563418,
+    "false_alarms": 0.30707610146862485
+   },
+   {
+    "trait": "injured",
+    "everyone": 0.034349363036083505,
+    "missed_long_stays": 0.020026702269692925,
+    "false_alarms": 0.06675567423230974
+   },
+   {
+    "trait": "large or extra large",
+    "everyone": 0.08624024544787567,
+    "missed_long_stays": 0.07209612817089453,
+    "false_alarms": 0.08277703604806408
+   },
+   {
+    "trait": "named breed",
+    "everyone": 0.2583205495898086,
+    "missed_long_stays": 0.3391188251001335,
+    "false_alarms": 0.021361815754339118
+   },
+   {
+    "trait": "more than one animal",
+    "everyone": 0.2286400320149403,
+    "missed_long_stays": 0.15086782376502003,
+    "false_alarms": 0.29506008010680906
+   },
+   {
+    "trait": "no photo",
+    "everyone": 0.022743947175348497,
+    "missed_long_stays": 0.07343124165554073,
+    "false_alarms": 0.010680907877169559
+   }
+  ],
+  "what_matters": {
+   "age": 0.11629462431861344,
+   "breed": 0.058253808495986006,
+   "advert (photos, text, fee, name)": 0.03669397606146165,
+   "group": 0.021542966594592716,
+   "vet_care": 0.020739713932444358,
+   "size": 0.0063592354727923135,
+   "species": 0.005649585426619042,
+   "fur": 0.004007055475444244,
+   "place": 0.003926533062651472,
+   "color": 0.0020136434226921017,
+   "sex": 0.0016946833577734077,
+   "health": 0.0015898648321968744
+  },
+  "mean_score_by_speed": [
+   0.22134876197185577,
+   0.20792884837090417,
+   0.24184563672838105,
+   0.2710983021454062,
+   0.3826245838602083
+  ]
+ },
+ "note": "Out-of-fold results from GroupKFold on RescuerID."
+}

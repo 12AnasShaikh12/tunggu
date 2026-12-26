@@ -1,0 +1,17 @@
+[
+ {"ref":"A16-57D4NARD","animal":"a16","payer":"p01","amount":5000,"fee":250,"status":"settled","paid_at":"2026-12-26T01:00:00.000Z","settled_at":"2026-12-26T19:00:00.000Z"},
+ {"ref":"A10-CMJNRN99","animal":"a10","payer":"p02","amount":2500,"fee":175,"status":"settled","paid_at":"2026-12-26T12:17:00.000Z","settled_at":"2026-12-26T19:00:00.000Z"},
+ {"ref":"A20-K2Q7UZG6","animal":"a20","payer":"p03","amount":10000,"fee":400,"status":"settled","paid_at":"2026-12-27T00:34:00.000Z","settled_at":"2026-12-27T19:00:00.000Z"},
+ {"ref":"A01-TFVRXCEY","animal":"a01","payer":"p04","amount":2500,"fee":175,"status":"settled","paid_at":"2026-12-27T05:51:00.000Z","settled_at":"2026-12-27T19:00:00.000Z"},
+ {"ref":"A18-2V2A2QND","animal":"a18","payer":"p05","amount":1000,"fee":130,"status":"settled","paid_at":"2026-12-27T13:08:00.000Z","settled_at":"2026-12-27T19:00:00.000Z"},
+ {"ref":"A20-9A7U536U","animal":"a20","payer":"p06","amount":5000,"fee":250,"status":"settled","paid_at":"2026-12-28T04:25:00.000Z","settled_at":"2026-12-28T19:00:00.000Z"},
+ {"ref":"A04-GQCD8EF4","animal":"a04","payer":"p07","amount":2500,"fee":0,"status":"refunded","paid_at":"2026-12-28T14:42:00.000Z","settled_at":"2026-12-28T19:00:00.000Z"},
+ {"ref":"A20-Q5HXBST7","animal":"a20","payer":"p08","amount":5000,"fee":250,"status":"settled","paid_at":"2026-12-29T11:59:00.000Z","settled_at":"2026-12-29T19:00:00.000Z"},
+ {"ref":"A07-XJPGE5A8","animal":"a07","payer":"p02","amount":2000,"fee":160,"status":"settled","paid_at":"2026-12-29T23:16:00.000Z","settled_at":"2026-12-30T19:00:00.000Z"},
+ {"ref":"A17-6YU2HGAC","animal":"a17","payer":"p09","amount":2500,"fee":175,"status":"settled","paid_at":"2026-12-30T15:33:00.000Z","settled_at":"2026-12-30T19:00:00.000Z"},
+ {"ref":"A21-DDZKMU5F","animal":"a21","payer":"p10","amount":1000,"fee":130,"status":"settled","paid_at":"2026-12-31T02:50:00.000Z","settled_at":"2026-12-31T19:00:00.000Z"},
+ {"ref":"A20-MT65Q7F9","animal":"a20","payer":"p11","amount":2500,"fee":175,"status":"settled","paid_at":"2027-01-01T10:07:00.000Z","settled_at":"2027-01-01T19:00:00.000Z"},
+ {"ref":"A10-U8BPTJNW","animal":"a10","payer":"p12","amount":5000,"fee":250,"status":"settled","paid_at":"2027-01-02T03:24:00.000Z","settled_at":"2027-01-02T19:00:00.000Z"},
+ {"ref":"A24-3NG8WWGD","animal":"a24","payer":"p01","amount":2500,"fee":175,"status":"settled","paid_at":"2027-01-03T01:41:00.000Z","settled_at":"2027-01-03T19:00:00.000Z"},
+ {"ref":"A17-A3NSZ9RD","animal":"a17","payer":"p13","amount":1000,"fee":0,"status":"failed","paid_at":"2027-01-03T13:58:00.000Z","settled_at":null}
+]
